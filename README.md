@@ -5,7 +5,7 @@ venues, including Polymarket, Kalshi and Manifold, read through
 [pdata.world](https://pdata.world)'s hosted MCP server.
 
 This repository holds only the plugin: a skill, the connector address, an icon and
-this page. There is no code to run and nothing to install on your computer.
+this page. It contains no code.
 
 ## What it does
 
