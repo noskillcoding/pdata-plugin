@@ -58,15 +58,11 @@ Send GET requests to `https://api.pdata.world/api/v1`:
 - History & clocks: `/events/{source}/{id}/history?range=7d&market_id={market_id}`
   and `/status`
 
-## Bulk exports and read-only SQL
+## Bulk exports
 
 - Nightly exports at `https://api.pdata.world/bulk/index.json`: `.jsonl.gz`
   for all 4 datasets (`markets-open`, `events-open`, `resolved`,
   `resolved-markets`) and ZSTD `.parquet` for the 3 flat tables.
-- Read-only Postgres (`pg.pdata.world`, port `6433`, db `pdata_new`, user
-  `pdata_readonly`, 5s timeout): query `pdata_public.events`, `markets`,
-  `source_stats`, `source_status`, `resolved_markets`, plus
-  `market_snapshots`, `market_snapshots_daily`, and `market_status_log`.
 
 ## Prices and clocks
 
