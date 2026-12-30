@@ -12,6 +12,8 @@ this page. It contains no code.
 - Finds the event behind a plain question, such as "chance of a US recession in 2027".
 - Gives the current price with its venue, its time in UTC and a link to check it.
 - Warns when a price comes from a thin or one-sided market.
+- Reads order books on Polymarket and Kalshi, and past trades there, on Polymarket US
+  and on Hyperliquid.
 
 ## What it does not do
 
